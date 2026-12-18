@@ -1,0 +1,9 @@
+.git
+.idea
+.mvn
+target
+bin
+.env
+.env.*
+.vercel
+*.log
